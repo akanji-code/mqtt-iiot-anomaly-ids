@@ -1,0 +1,13 @@
+model,condition,attack_windows_detected,attack_windows_total,recall_pct,false_alarms,normal_windows_total,fpr_pct
+Isolation Forest,combined,43,43,100.0,5,68,7.4
+Isolation Forest,fdi,14,14,100.0,0,31,0.0
+Isolation Forest,normal,0,0,,25,64,39.1
+Isolation Forest,replay,15,15,100.0,0,35,0.0
+One-Class SVM,combined,42,43,97.7,6,68,8.8
+One-Class SVM,fdi,14,14,100.0,1,31,3.2
+One-Class SVM,normal,0,0,,13,64,20.3
+One-Class SVM,replay,13,15,86.7,4,35,11.4
+Random Forest,combined,41,43,95.3,0,68,0.0
+Random Forest,fdi,14,14,100.0,0,31,0.0
+Random Forest,normal,0,0,,1,64,1.6
+Random Forest,replay,12,15,80.0,0,35,0.0
