@@ -1,0 +1,12 @@
+paho-mqtt
+scapy
+scikit-learn
+pandas
+numpy
+psutil
+
+# Note: version pins were deliberately removed. The original pinned
+# versions predated some newer Python releases (e.g. 3.13) and had no
+# prebuilt wheels available, causing silent pip install failures. For an
+# exact, reproducible version list, run `pip freeze > requirements-lock.txt`
+# after a successful install.
